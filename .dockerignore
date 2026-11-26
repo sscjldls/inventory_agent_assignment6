@@ -1,0 +1,9 @@
+# Never bake secrets or junk into the (public) image
+.env
+.git
+.github
+.gitignore
+__pycache__/
+*.pyc
+.vscode/
+*.pdf

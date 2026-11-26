@@ -1,0 +1,8 @@
+# Secrets - the Groq key lives in .env locally and in a GitHub secret in CI
+.env
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/

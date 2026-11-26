@@ -60,7 +60,7 @@ jobs:
   # ---------------------------------------------------------------
   deploy:
     needs: test
-    runs-on: [self-hosted, portfolio-deploy]
+    runs-on: [self-hosted, agent-deploy]
     permissions:
       contents: read
       packages: read
